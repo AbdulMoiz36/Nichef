@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nichef</title>
+    <!-- Favicon -->
+     <link rel="shortcut icon" href="./images/decoration-bottom-left-small.png">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bitcount:wght@100..900&family=Didact+Gothic&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Londrina+Solid:wght@100;300;400;900&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Fontawesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Early Load Background Image -->
+    <link rel="preload" as="image" href="./images/banner-back.png" />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/mediaquries.css" />
+  </head>
+  <body>
+    <section class="banner">
+      <img
+        class="decoration-image deco-left"
+        src="./images/decoration-left.png"
+        alt="decorative-image"
+      />
+      <img
+        class="decoration-image deco-left-small"
+        src="./images/decoration-bottom-left-small.png"
+        alt="decorative-image"
+      />
+      <img
+        class="decoration-image deco-top-center"
+        src="./images/decoration-top-center.png"
+        alt="decorative-image"
+      />
+      <img
+        class="decoration-image deco-top-right"
+        src="./images/decoration-top-right.png"
+        alt="decorative-image"
+      />
+      <img
+        class="decoration-image deco-right-small"
+        src="./images/decoration-bottom-right-small.png"
+        alt="decorative-image"
+      />
+      <img
+        class="decoration-image deco-bottom-right"
+        src="./images/decoration-bottom-right.png"
+        alt="decorative-image"
+      />
+      <!-- Header -->
+      <div class="header">
+        <img src="./images/logo.png" alt="logo" class="logo" />
+        <div class="main-menu">
+          <ul>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Recipies</a></li>
+            <li><a href="#">Solutions</a></li>
+            <li><a href="#">Our Kitchen</a></li>
+          </ul>
+          <div class="login-booking">
+            <a href="#">Login</a>
+            <button class="book-tbl-button">Book A Table</button>
+            <i class="fa-solid fa-bars" id="menu-btn"></i>
+          </div>
+        </div>
+      </div>
+
+      <div id="overlay"></div>
+
+      <nav id="drawer">
+        <i class="fa-solid fa-xmark" id="close-btn"></i>
+        <ul>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Recipies</a></li>
+          <li><a href="#">Solutions</a></li>
+          <li><a href="#">Our Kitchen</a></li>
+          <br>
+          <li><a href="#">Login</a></li>
+        </ul>
+      </nav>
+      <!-- Banner Content -->
+      <div class="banner-content">
+        <h1 class="banner-title">
+          A space for <span class="title-decoration-top">diverse</span
+          ><br /><span class="title-decoration">culinary stories</span>
+        </h1>
+        <p class="banner-subtitle">
+          In your turn, fall in love with the know-how and the interpersonal
+          skills of the <br class="subtitle-break" />
+          people here. Discover and savor! Let yourself be guided, let yourself
+          be charmed!
+        </p>
+        <button class="book-tbl-button">Book A Table</button>
+      </div>
+    </section>
+
+    <!-- Section 2 - Our Range Of Vision -->
+    <section class="vision-section vision-bg-clr">
+      <div class="vision-header">
+        <h2 class="vision-title">
+          Our Range Of <span class="vision-decoration">Vision</span>
+        </h2>
+      </div>
+      <div class="vision-items-group">
+        <div class="vision-item">
+          <img src="./images/s2-icon-1.png" alt="calander-icon" />
+          <p>4+<br />years</p>
+        </div>
+        <div class="vision-item">
+          <img src="./images/s2-icon-2.png" alt="beef-icon" />
+          <p>fresh<br />beef</p>
+        </div>
+        <div class="vision-item">
+          <img src="./images/s2-icon-3.png" alt="fork&knife-icon" />
+          <p>20+<br />resturants</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section-3 Our Menu -->
+    <section class="our-menu-section our-menu-section-bg">
+      <div class="our-menu-content our-menu-decoration">
+        <h2 class="our-menu-title">Our menu is <span class="our-menu-decoration-top">traditional</span><br>beef culture, with an <span class="innovative-twist">innovative twist.</span></h2>
+        <p>Welcome to Nichef. Each meal from our restoraunt is much more than its ingredients. It is a precise balance of science and craft. It takes patience and time, and is the result of experimentation, refinement, and physical hard work.</p>
+        <button class="book-tbl-button">Read About Us</button>
+      </div>
+
+      <img
+        src="./images/s3-side-image.png"
+        alt="image of black block"
+        loading="lazy"
+      />
+    </section>
+
+<!-- Section-4 Magic in Making -->
+    <section class="vision-section magic-section-bg-clr">
+      <div class="vision-header">
+        <h2 class="vision-title">
+          This is <span class="vision-decoration">magic</span> in the making
+        </h2>
+      </div>
+      <div class="magic-items-group">
+        <div class="magic-item magic-card-1">
+          <h3>Beef grilled</h3>
+          <p>Holstein carpacario beef matured, dry sausage, chorizo</p>
+        </div>
+        <div class="magic-item magic-card-2">
+          <h3>Beef Tartare</h3>
+          <p>Caper, pickles, shallot, parsley and english sauce</p>
+        </div>
+        <div class="magic-item magic-card-3">
+          <h3>Chicken Meal</h3>
+          <p>Hand cut battered, served with buffalo sweet chili or BBQ sauce</p>
+        </div>
+        
+      </div>
+      <button class="book-tbl-button">Discover Our Menu</button>
+    </section>
+
+
+    <!-- Section-5 Delicious Beef -->
+    <section class="our-menu-section delicious-beef-section-bg ">
+      <div class="delicious-beef-side-image">
+        <img
+        src="./images/delicious-beef-side-image.png"
+        alt="image of black block"
+        loading="lazy"
+        />
+      </div>
+      <div class="our-menu-content delicious-beef-decoration">
+        <h2 class="our-menu-title delicious-title"><span class="delicious-beef">Delicious beef</span> & all the extra work</h2>
+        <p>Our chefs will make the five star look & taste get to your door in no time. Enjoy spending time with your family at your house while still having the most delicious food ever.</p>
+        <button class="book-tbl-button">Learn More</button>
+      </div>
+    </section>
+
+
+    <!-- Section 6 - Our Gallery -->
+    <section class="vision-section gallery-section-bg-clr">
+      <div class="vision-header">
+        <h2 class="vision-title gallery-title">
+          See our <span class="vision-decoration">gallery</span> pictures
+        </h2>
+      </div>
+      <div class="gallery-items-group">
+        <div class="gallery-item">
+          <img src="./images/gallery-img.png" alt="circle" />
+        </div>
+        <div class="gallery-item">
+          <img src="./images/gallery-img.png" alt="circle" />
+        </div>
+        <div class="gallery-item">
+          <img src="./images/gallery-img.png" alt="circle" />
+        </div>
+      </div>
+      <button class="book-tbl-button gallery-btn">See More</button>
+    </section>
+
+
+    <!-- Section 7 - Final Slogan -->
+     <section class="final-slogan-decoration">
+      <div class="final-slogan-section">
+        <p class="final-slogan">Sink your teeth in and experience a better way to <br><span class="final-slogan-deco">beef</span>
+        </p>
+        <button class="book-tbl-button">Book a Table</button>
+      </div>
+      
+     </section>
+
+     <!-- Section- 8 Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-logo">
+          <img src="./images/footer-logo.png" alt="logo" />
+        </div>
+        <div class="footer-links">
+          <h2>Sitemap</h2>
+          <ul>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Recipies</a></li>
+            <li><a href="#">Solutions</a></li>
+            <li><a href="#">Our Kitchen</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h2>Terms Use</h2>
+          <ul>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Recipies</a></li>
+            <li><a href="#">Solutions</a></li>
+            <li><a href="#">Our Kitchen</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h2>Support</h2>
+          <ul>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Recipies</a></li>
+            <li><a href="#">Solutions</a></li>
+            <li><a href="#">Our Kitchen</a></li>
+          </ul>
+        </div>
+        <div class="footer-links footer-socials">
+          <h2>Follow Us</h2>
+          <ul class="footer-socials-list">
+            <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-pinterest"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+            <li><a href="#"><i class="fa-brands fa-linkedin"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>©nichef 2025. All rights reserved.</p>
+      </div>
+      </footer>
+      
+
+    <!-- JavaScripts -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
